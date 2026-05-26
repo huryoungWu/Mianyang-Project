@@ -1,0 +1,5 @@
+data
+results
+results_seq2seq_*/
+weight
+best_seq2seq_model.pth
